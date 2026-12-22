@@ -17,6 +17,7 @@
     th.classList.remove("on");
     tv.pause();tv.removeAttribute("src");tv.load();
     if(last)last.focus();
+    if(hv)hv.play().catch(function(){});
   }
 
   [].forEach.call(document.querySelectorAll("[data-src]"),function(el){
