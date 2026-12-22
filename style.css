@@ -32,13 +32,10 @@ nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;pa
 .nb.x:hover{background:#fff}
 
 /* ---------- hero ---------- */
-.hero{max-width:1600px;margin:0 auto;position:relative}
+.hero{position:relative}
 .banner{position:relative}
 .banner img{display:block;width:100%;height:auto;
-  -webkit-mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent),linear-gradient(#000 78%,transparent);
-  -webkit-mask-composite:source-in;
-  mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent),linear-gradient(#000 78%,transparent);
-  mask-composite:intersect}
+  -webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
 .title{position:absolute;left:var(--title-left);top:var(--title-top);
   font-family:var(--disp);font-weight:400;font-size:clamp(1.3rem,4.4vw,5rem);line-height:.98;letter-spacing:.02em;white-space:nowrap;text-align:left;
   color:#f6f0e4;text-shadow:0 .045em 0 #04362f,0 0 .5em rgba(53,217,184,.5),0 .12em .6em #000}
