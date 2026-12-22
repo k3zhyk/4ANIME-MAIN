@@ -7,7 +7,6 @@ Files: `index.html` (home), `episodes.html` (all episodes), `style.css`, `script
 ## Edit the content
 - Title position on the banner: `--title-top` at the top of `style.css`.
 - How far the video box climbs over the banner: `--video-overlap` in `style.css`.
-- Dragon paw over the video: put a transparent PNG at `assets/dragon-paw.png`. It is hidden automatically if the file is missing. Position and size are in `.paw` in `style.css`.
 - New episode: add a button like the existing ones in `index.html` and `episodes.html` (`data-src` is the video file, `data-title` is the popup title), and drop the video and a thumbnail into `assets/`.
 - X link: search for `x.com/4anime_bnb` in both HTML files.
 
