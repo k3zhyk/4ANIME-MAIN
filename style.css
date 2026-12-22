@@ -5,14 +5,14 @@
 
 :root{
   color-scheme:dark;
-  --bg:#040506;--ink:#efe9dd;--mut:#a9a79f;--red:#e0222d;--red-d:#7a0f16;--teal:#35d9b8;
+  --bg:#040506;--ink:#efe9dd;--mut:#a9a79f;--red:#e0222d;--red-d:#7a0f16;--green:#50cd8c;--green-d:#1d7a4b;--teal:#35d9b8;
   --line:rgba(255,255,255,.13);
   --disp:"Bowlby One","Impact","Arial Black",sans-serif;
   --body:"Archivo","Helvetica Neue",Arial,sans-serif;
   /* easy knobs */
   --title-top:8%;       /* vertical position of The Thing Under My Bed on the banner */
   --title-left:3.5%;    /* horizontal position of the title on the banner */
-  --video-overlap:5vw;  /* how far the video box climbs over the banner */
+  --video-overlap:13vw;  /* how far the video box climbs over the banner */
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;background:var(--bg);-webkit-text-size-adjust:100%}
@@ -40,21 +40,22 @@ nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px;pa
   font-family:var(--disp);font-weight:400;font-size:clamp(1.3rem,4.4vw,5rem);line-height:.98;letter-spacing:.02em;white-space:nowrap;text-align:left;
   color:#f6f0e4;text-shadow:0 .045em 0 #04362f,0 0 .5em rgba(53,217,184,.5),0 .12em .6em #000}
 
-.below{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,42%);gap:clamp(18px,3.4vw,56px);padding:0 max(16px,4vw);align-items:start}
-.story{padding-top:clamp(14px,2.2vw,32px);max-width:520px}
+.below{margin-top:calc(var(--video-overlap) * -1);position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,42%);gap:clamp(18px,3.4vw,56px);padding:0 max(16px,4vw);align-items:start}
+
+.story{padding-top:calc(var(--video-overlap) * .72);text-shadow:0 1px 10px #000;max-width:520px}
 .kicker{display:block;font-weight:800;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
 .story p{font-size:.9rem;color:var(--mut);max-width:46ch}
 .story p+p{margin-top:8px}
-.story .btn{margin-top:20px}
+.story .btn{text-shadow:none;margin-top:22px;min-height:68px;padding:0 40px;font-size:1.1rem;border-radius:10px}
 
-.vwrap{position:relative;margin-top:calc(var(--video-overlap) * -1);z-index:2}
+.vwrap{position:relative;z-index:2}
 .vbox{position:relative;aspect-ratio:16/9;background:#000;border:1px solid rgba(255,255,255,.2);border-radius:6px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.75),0 0 40px rgba(53,217,184,.1)}
 .vbox video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
 
 /* ---------- buttons ---------- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 24px;border-radius:6px;border:0;background:var(--red);color:#fff;font-family:var(--body);font-weight:800;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 var(--red-d);transition:transform .12s,box-shadow .12s}
-.btn:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--red-d)}
-.btn:active{transform:translateY(6px);box-shadow:0 0 0 var(--red-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 24px;border-radius:6px;border:0;background:var(--green);color:#04140c;font-family:var(--body);font-weight:800;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 var(--green-d);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--green-d)}
+.btn:active{transform:translateY(6px);box-shadow:0 0 0 var(--green-d)}
 .btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none;color:var(--ink)}
 .btn.ghost:hover{background:rgba(255,255,255,.08);transform:none}
 
